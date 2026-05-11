@@ -18,18 +18,18 @@ pip install -r requirements.txt
 python manage.py migrate
 python manage.py runserver
 
-# El backend estará en: http://localhost:8000
+## El backend estará en: http://localhost:8000
 
 ## 3. Configurar el Frontend (Angular)
 cd Frontend
 npm install
 ng serve
 
-# El frontend estará en: http://localhost:4200
+## El frontend estará en: http://localhost:4200
 
 ---
 
-## 🔍 Endpoints de verificación
+## Endpoints de verificación
 - Frontend: http://localhost:4200
 - Backend: http://localhost:8000
 - API Healthcheck: http://localhost:8000/api/health/
