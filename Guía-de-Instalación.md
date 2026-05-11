@@ -7,13 +7,12 @@ git clone https://github.com/devcordoba/mano-a-mano.git
 cd mano-a-mano
 
 ## 2. Configurar el Backend (Django)
-# (Se recomienda abrir una terminal para este proceso)
 cd Backend
 python -m venv venv
 
-# Activar entorno virtual:
-# En Windows: .\venv\Scripts\activate
-# En Linux/Mac: source venv/bin/activate
+## Activar entorno virtual:
+ En Windows: .\venv\Scripts\activate
+ En Linux/Mac: source venv/bin/activate
 
 pip install -r requirements.txt
 python manage.py migrate
@@ -22,7 +21,6 @@ python manage.py runserver
 # El backend estará en: http://localhost:8000
 
 ## 3. Configurar el Frontend (Angular)
-# (Abrir una SEGUNDA terminal en la raíz del proyecto)
 cd Frontend
 npm install
 ng serve
