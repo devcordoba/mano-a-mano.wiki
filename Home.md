@@ -5,8 +5,7 @@
 ### Secciones de la documentación
 * [[Descripción del Proyecto]]
 * [[Guía de Instalación]]
-* [[Manual de Uso]]
-* [[Equipo y Estado]]
+* [[Integrantes y Roles]]
 
 ---
 > **Estado del proyecto:** En desarrollo 
