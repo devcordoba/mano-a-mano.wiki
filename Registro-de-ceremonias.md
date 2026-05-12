@@ -134,7 +134,7 @@ Se definieron los bloques de trabajo: **Definición del problema, Documentación
 
 ### Objetivo del Sprint
 
-Tener una aplicación full stack funcional con registro de usuarios, login con token, navegación entre vistas y documentación IEEE 830 completa, todo integrado en un repositorio con flujo Git definido.
+Tener una aplicación full stack funcional con registro de usuarios, login con token, navegación entre vistas y documentación completa, todo integrado en un repositorio con flujo Git definido.
 
 ### Distribución de responsabilidades
 
@@ -207,113 +207,14 @@ Tener una aplicación full stack funcional con registro de usuarios, login con t
 ### ¿Qué salió bien?
 
 - La división de responsabilidades funcionó: backend y frontend avanzaron en paralelo sin bloquearse mutuamente
-- El stack elegido (Angular + Django + MySQL) resultó adecuado para el alcance del proyecto
-- La documentación IEEE 830 quedó completa
+- La documentación uedó completa
 
 ### ¿Qué mejorar?
-
-- La configuración del entorno (CORS, variables de entorno) consumió tiempo no planificado
-- Los mensajes de error del backend no eran consistentes, lo que dificultó las pruebas manuales
 - Faltó un checklist de criterios de aceptación por historia antes de dar una tarea por terminada
 
 ### Acciones para el Sprint 2
 
-| Responsable | Acción |
-|-------------|--------|
-| Lucas | Agregar permisos granulares por rol en los ViewSets |
-| Lanfranco | Mejorar accesibilidad y contraste en componentes Bootstrap |
-| Gonzalo | Unificar manejo de errores de API en un servicio centralizado |
-| Pilar | Incorporar criterios de aceptación más específicos para la funcionalidad de mensajería |
-| Ivo | Crear checklist de validación por historia de usuario para el próximo sprint |
-
-
-# Sprint 2 – Construcción del Panel Integrado
-
-**Período:** Mayo 2026
-
-## Objetivo
-Consolidar el desarrollo **full stack**, completando el panel integrado con CRUD de organizaciones, oportunidades, postulaciones y mensajería; dockerización del proyecto y documentación final.
-
----
-
-## Sprint Planning — 10/05/2026
-
-- Panel integrado con 7 pestañas como objetivo central del sprint
-- Lucas Monzón: backend (bandeja de mensajes, filtros en ViewSets, Docker Compose)
-- Lanfranco Darel Caballero: frontend (componentes del panel: organizaciones, publicar oferta, postulantes)
-- Gonzalo Quiroga: frontend (feed de oportunidades, postulaciones, mensajería con chat burbujas)
-- Pilar Molina: documentación Actividad 3, actualización de requisitos y backlog
-- Ivo Konstantinow: pruebas funcionales end-to-end del panel, coherencia documental
-- Issues y tareas vinculadas al Sprint 2
-- Fechas de revisión y checklist de entregables establecidos
-
----
-
-## Dailys
-
-### 12/05/2026
-| Integrante | Avance | Bloqueos |
-|------------|--------|----------|
-| Lucas | Docker Compose con 3 servicios (db, backend, frontend), scripts setup Linux/Windows | Ninguno |
-| Lanfranco | Componente de organizaciones con formulario alta/edición, validación de URL sitio web | Ninguno |
-| Gonzalo | Feed de oportunidades activas con tarjetas Bootstrap, botón Postularme | Ninguno |
-| Pilar | Documento Actividad 3 — secciones 1 a 4 (contexto, viabilidad, alcance, SMART) | Ninguno |
-| Ivo | Verificación de flujo registro → login → panel sin errores | Ninguno |
-
-### 19/05/2026
-| Integrante | Avance | Bloqueos |
-|------------|--------|----------|
-| Lucas | Endpoint bandeja mensajes, filtros query params en oportunidades y postulaciones | Ninguno |
-| Lanfranco | Formulario publicar oferta con 27 categorías de tipo actividad, selector de organización | Ninguno |
-| Gonzalo | Sistema de mensajería con hilos contextuales y chat burbujas, sección postulantes | Ninguno |
-| Pilar | Documento Actividad 3 completo — secciones 5 a 9 (requisitos, stakeholders, HU, bibliografía) | Ninguno |
-| Ivo | Pruebas de CRUD organizaciones y oportunidades, verificación de constraint duplicados en postulaciones | Ninguno |
-
----
-
-## Sprint Review — 23/05/2026
-
-**Resultados demostrados:**
-- Panel integrado funcional con 7 pestañas: Oportunidades, Mis postulaciones, Mis publicaciones, Postulantes, Mensajes, Mis organizaciones, Publicar oferta
-- CRUD completo de organizaciones vinculadas al usuario propietario
-- CRUD de oportunidades con campos completos (título, descripción, ubicación, causa, tipo actividad, disponibilidad, requisitos, cupos, fecha, activa)
-- Postulación con validación de duplicados (constraint unique voluntario+oportunidad)
-- Gestión de estados de postulación (PEN/ACE/REC) desde vista de postulantes
-- Mensajería contextual con bandeja de recibidos/enviados por usuario
-- Selector staff para inspección de datos en modo demo
-- Dockerización completa: `docker-compose.yml` con MySQL 8 + Django + Angular
-- Documentación actualizada: Actividad 3, requisitos IEEE 830, DER, esquema SQL
-
----
-
-## Sprint Retrospective
-
-| Integrante | Evaluación / Aprendizaje | Mejora propuesta |
-|------------|--------------------------|------------------|
-| Lucas | Dockerización del proyecto y API completa con bandeja de mensajes | Implementar filtros avanzados (ubicación, causa) como query params GET |
-| Lanfranco | Componentes Angular standalone con signals para estado reactivo | Mejorar UX en formularios largos (publicar oferta) con pasos o acordeón |
-| Gonzalo | Chat con hilos contextuales y gestión de pestañas dinámicas | Agregar notificaciones visuales de mensajes nuevos |
-| Pilar | Documentación completa alineada a consigna con trazabilidad RF → HU → CA | Vincular Issues de GitHub con milestones por sprint |
-| Ivo | Cobertura manual de flujos principales sin errores bloqueantes | Incorporar tests unitarios en backend (al menos modelos y serializers) |
-
----
-
-## Novedades del equipo
-- Interceptor HTTP funcional con exclusión de ruta de login
-- Guard de ruta
-- Endpoint para `bandeja` para mensajería (recibidos + enviados )
-- Scripts de setup interactivos para Docker Linux y Windows
-
----
-
-## Historias de Usuario – Referencia por Sprint
-
-| Sprint | Historias incluidas |
-|--------|-------------------|
-| Sprint 0 | Definición del problema, pain points, backlog inicial (HU01–HU05 EV1) |
-| Sprint 1 | US-01 Registro, US-02 Login/Logout, US-03 Publicar oportunidades, US-04 Postulaciones, US-05 Gestión organización, US-06 Mensajería |
-
----
+Mejor seguridad, implementar sisterma de valoración, soporte de imágenes, mejorar en el aspecto UX/UI.
 
 ## Documentación actualizada
 
@@ -324,20 +225,6 @@ Consolidar el desarrollo **full stack**, completando el panel integrado con CRUD
 | Esquema SQL | [`Documentación/mano-a-mano-esquemaDB.sql`](https://github.com/devcordoba/mano-a-mano/blob/main/Documentación/mano-a-mano-esquemaDB.sql) |
 | Wiki | [Link](https://github.com/devcordoba/mano-a-mano/wiki) |
 | Registro de ceremonias Scrum | [Link](https://github.com/devcordoba/mano-a-mano/wiki/Registro-de-ceremonias) |
-
----
-
-## Entregables del Sprint 2
-- API REST funcional con 6 ViewSets CRUD + auth + healthcheck + bandeja
-- SPA Angular con 4 páginas y panel integrado de 7 pestañas
-- Base de datos MySQL normalizada con 5 tablas de dominio + auth_user
-- Dockerización completa (3 servicios)
-- Documentación Actividad 3 (viabilidad, alcance, SMART, RF/RNF, stakeholders, HU)
-- Especificación IEEE 830 con 14 RF, 6 RNF y 14 HU
-- DER, modelo relacional y script DDL actualizados
-- Backlog con Issues en GitHub
-
-**Sprint cerrado:** 23/05/2026
 
 ---
 
