@@ -140,18 +140,18 @@ Tener una aplicación full stack funcional con registro de usuarios, login con t
 
 | Integrante | Rol en el sprint |
 |------------|-----------------|
-| Lucas Monzón | Backend: modelos, ViewSets, autenticación, migraciones |
-| Lanfranco Darel Caballero | Frontend: layout, navbar, footer, estilos Bootstrap |
-| Gonzalo Quiroga | Frontend: páginas Inicio y Login, formularios |
-| Pilar Molina | Documentación: requisitos IEEE 830, HU con criterios Gherkin |
-| Ivo Konstantinow | QA: validaciones funcionales, revisión de criterios de aceptación, creación de pages usuarios & admin |
+| Lucas Monzón | Backend: Models, serializers.py |
+| Lanfranco Darel Caballero | Frontend: Dashboard, migraciones, documentación |
+| Gonzalo Quiroga | Frontend: páginas Inicio, quienes somos, core, services |
+| Pilar Molina | Frontend paleta de colores, actualizacion de requeriments.txt, configuración python, componentes compartidos,  |
+| Ivo Konstantinow | Rutas backend, ViewSets
 
 ### Backlog seleccionado
 
-1. **Backend:** Modelos Django (PerfilUsuario, Organizacion, OportunidadVoluntariado, Postulacion, Mensaje), serializers, ViewSets CRUD, endpoints de autenticación (login/logout/me) con token DRF
-2. **Frontend:** SPA Angular con páginas Inicio, Login, Panel y Quiénes somos; navbar responsive con estado de sesión; routing con lazy loading
-3. **Base de datos:** Migración inicial, script DDL MySQL, DER documentado con Mermaid
-4. **Documentación:** Especificación IEEE 830, actualización del README, DER y modelo relacional
+1. **Backend:** Modelos Django (PerfilUsuario, Organizacion, OportunidadVoluntariado, Postulacion, Mensaje), serializers, CRUD, endpoints de autenticación con token
+2. **Frontend:** SPA Angular con páginas Inicio, Login, Dashboard y Quiénes somos; navbar
+3. **Base de datos:** Migración inicial, script MySQL, DER y modelo relacional documentado
+4. **Documentación:** Documentación del proyecto, actualización del README, DER y modelo relacional
 
 ---
 
@@ -161,22 +161,21 @@ Tener una aplicación full stack funcional con registro de usuarios, login con t
 
 | Integrante | ¿Qué hice? | ¿Qué haré? | ¿Tengo bloqueos? |
 |------------|------------|------------|------------------|
-| Lucas | Modelos Django creados, migración inicial ejecutada, ViewSets básicos | Implementar auth con token DRF | Ninguno |
-| Lanfranco | Estructura Angular generada, navbar y footer con Bootstrap | Desarrollar página Login | Ninguno |
-| Gonzalo | Página de inicio con hero informativo y formulario de registro | Integrar formulario con la API | Ninguno |
-| Pilar | Borrador de requisitos IEEE 830 con RF01–RF05 y RNF01–RNF03 | Completar trazabilidad RF → HU | Ninguno |
-| Ivo | Revisión de criterios de aceptación HU01–HU05 | Continuar con HU06–HU10 | Ninguno |
+| Lucas Monzón | Modelos Django creados, serializers y ViewSets básicos | Prueba autenticación con token | Ninguno |
+| Lanfranco Darel Caballero | Dashboard inicial, migración aplicada, documentación base del proyecto | Desarrollar mejoras en documentación y estructura del dashboard | Ninguno |
+| Gonzalo Quiroga | Página de inicio (Home), sección "Quiénes somos", estructura de core y services frontend | Integrar formularios con la API backend | Ninguno |
+| Pilar Molina | Configuración de entorno Python, actualización de `requirements.txt`, definición de paleta de colores, componentes compartidos base | Continuar configuración de UI y reutilización de componentes | Ninguno |
+| Ivo Konstantinow | Definición y mantenimiento de rutas backend, implementación de ViewSets | Continuar expansión de endpoints y pruebas de API | Ninguno |
 
 ### Daily — 05/05/2026
 
 | Integrante | ¿Qué hice? | ¿Qué haré? | ¿Tengo bloqueos? |
 |------------|------------|------------|------------------|
-| Lucas | Auth con token DRF funcional (login/logout/me), healthcheck, serializers completos | Revisar permisos y pruebas de endpoints | Configuración CORS inicial |
-| Lanfranco | Página Login con validaciones, paleta de colores CSS custom properties | Ajustes responsive y accesibilidad | Ninguno |
-| Gonzalo | Validaciones de formulario registro, integración con `POST /api/usuarios/` | Refinamiento de mensajes de error | Ninguno |
-| Pilar | Trazabilidad RF → HU completada, documento IEEE con 14 RF y 6 RNF | Revisión final del documento | Ninguno |
-| Ivo | Pruebas manuales de registro y login, verificación de mensajes de error | Documentar inconsistencias encontradas | Ninguno |
-
+| Lucas Monzón | Auth con token, serializers completos y healthcheck | Revisar permisos y tests de endpoints | Ninguno |
+| Lanfranco Darel Caballero | Dashboard actualizado y documentación del proyecto mejorada | Ajustes de UI y mejoras de estructura frontend | Ninguno |
+| Gonzalo Quiroga | Validaciones del formulario de registro | Mejorar manejo de errores en frontend | Ninguno |
+| Pilar Molina | Estandarización de paleta de colores, actualización de `requirements.txt`, ajustes de configuración Python | Revisión de consistencia visual y componentes compartidos | Ninguno |
+| Ivo Konstantinow | Pruebas manuales de registro y login, verificación de endpoints backend | Documentar inconsistencias y mejoras en API | Ninguno |
 ---
 
 ## Sprint Review
@@ -186,18 +185,16 @@ Tener una aplicación full stack funcional con registro de usuarios, login con t
 
 ### Funcionalidades demostradas y aceptadas
 
-- Registro de usuario funcional desde página de inicio con validaciones cliente y servidor
-- Login/logout con token DRF; interceptor Angular agrega cabecera `Authorization: Token`
-- Guard de ruta: usuario autenticado no puede acceder a `/login` (redirige a `/panel`)
-- API REST operativa con 6 ViewSets CRUD + endpoints de autenticación + healthcheck
-- Navegación SPA funcional: `/inicio`, `/login`, `/panel`, `/nosotros`
-- Navbar responsive con indicación de sesión activa (nombre de usuario y botón salir)
-- Modelo de datos completo migrado a MySQL (5 tablas + auth_user)
-- Documentación IEEE 830 con 14 RF, 6 RNF y 14 HU con criterios Gherkin
+- Registro de usuario funcional desde página de inicio con validaciones
+- Login/logout con token y interceptor Angular agrega cabecera `Authorization`
+- API REST
+- Navegación SPA funcional: `/inicio`, `/login`, `/dashboard`, `/nosotros`
+- Navbar
+- Modelo de datos completo 
+- Documentación del proyecto
 
 ### Observaciones
 
-- El panel aún no diferencia vistas por rol; se traslada al Sprint 2
 - La configuración CORS requirió ajustes manuales en el `.env`; se documenta en el README para evitar repetirlo
 
 ---
@@ -302,13 +299,10 @@ Consolidar el desarrollo **full stack**, completando el panel integrado con CRUD
 ---
 
 ## Novedades del equipo
-- Paleta de colores personalizada via CSS custom properties (magenta, orange, blue, green, lavender)
-- Selector de usuario staff para modo demo/inspección
 - Interceptor HTTP funcional con exclusión de ruta de login
-- Guard de ruta `guestGuard` para evitar acceso a login con sesión activa
-- Constraint de base de datos para postulaciones únicas (voluntario + oportunidad)
-- Endpoint custom `bandeja` para mensajería (recibidos + enviados en una sola consulta)
-- Scripts de setup interactivos para Docker en Linux (`setup.linux.sh`) y Windows (`setup.windows.bat`)
+- Guard de ruta
+- Endpoint para `bandeja` para mensajería (recibidos + enviados )
+- Scripts de setup interactivos para Docker Linux y Windows
 
 ---
 
@@ -317,20 +311,19 @@ Consolidar el desarrollo **full stack**, completando el panel integrado con CRUD
 | Sprint | Historias incluidas |
 |--------|-------------------|
 | Sprint 0 | Definición del problema, pain points, backlog inicial (HU01–HU05 EV1) |
-| Sprint 1 | US-01 Registro, US-02 Login/Logout, US-04 Feed oportunidades, HU-10 Navegación, HU-12 Interceptor token |
-| Sprint 2 | US-03 Gestión organización, US-05 Publicar oportunidades, US-06 Postulaciones, US-07 Mensajería, HU-13 Panel integrado |
+| Sprint 1 | US-01 Registro, US-02 Login/Logout, US-03 Publicar oportunidades, US-04 Postulaciones, US-05 Gestión organización, US-06 Mensajería |
 
 ---
 
 ## Documentación actualizada
 
-| Documento | Ubicación |
-|-----------|-----------|
-| Actividad 3 — Documentación inicial de proyecto | [`docs/actividad-3-documentacion-inicial-proyecto.md`](./actividad-3-documentacion-inicial-proyecto.md) |
-| Especificación IEEE 830 — Requisitos | [`docs/requisitos.md`](./requisitos.md) |
-| DER y Modelo Relacional | [`docs/DER_Y_MODELO_RELACIONAL.md`](./DER_Y_MODELO_RELACIONAL.md) |
-| Esquema SQL MySQL | [`docs/mysql_schema_manoamano.sql`](./mysql_schema_manoamano.sql) |
-| README — Instalación y endpoints | [`README.md`](../README.md) |
+| Documento | Ubicaación |
+|-----------|------------|
+| Documentación del proyecto | https://github.com/devcordoba/mano-a-mano/blob/main/Documentación/Documentación del proyecto.md |
+| DER y modelo relacional | [`Documentación/DER_Y_MODELO_RELACIONAL.md`](https://github.com/devcordoba/mano-a-mano/blob/main/Documentación/DER_Y_MODELO_RELACIONAL.md) |
+| Esquema SQL | [`Documentación/mano-a-mano-esquemaDB.sql`](https://github.com/devcordoba/mano-a-mano/blob/main/Documentación/mano-a-mano-esquemaDB.sql) |
+| Wiki | [Link](https://github.com/devcordoba/mano-a-mano/wiki) |
+| Registro de ceremonias Scrum | [Link](https://github.com/devcordoba/mano-a-mano/wiki/Registro-de-ceremonias) |
 
 ---
 
@@ -353,7 +346,7 @@ Consolidar el desarrollo **full stack**, completando el panel integrado con CRUD
 | Recurso | URL |
 |---------|-----|
 | Repositorio GitHub | <https://github.com/devcordoba/mano-a-mano> |
-| GitHub Projects (Kanban) |  |
-| GitHub Issues |  |
+| GitHub Projects (Kanban) | <https://github.com/orgs/devcordoba/projects/17> |
+| GitHub Issues | <https://github.com/devcordoba/mano-a-mano/issues> |
 
 ---
