@@ -6,6 +6,7 @@
 * [[Descripción del Proyecto]]
 * [[Guía de Instalación]]
 * [[Integrantes y Roles]]
+* [[Registro de ceremonias]]
 
 ---
 > **Estado del proyecto:** En desarrollo 
