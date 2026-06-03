@@ -7,7 +7,7 @@
 ## 📚 Secciones de la documentación
 
 - [Proyecto ABP](https://docs.google.com/document/d/1WFdoksP9muZmzG-PUVKqkD0rzr_xYjdVWgxulWF-0Gk/edit?usp=sharing)
-- [Poster](#)
+- [Poster](https://canva.link/4l6he1pd8jto3jx)
 - [Descripción del Proyecto](https://github.com/devcordoba/mano-a-mano/wiki/Descripci%C3%B3n-del-Proyecto)
 - [Guía de Instalación](https://github.com/devcordoba/mano-a-mano/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
 - [Integrantes y Roles](https://github.com/devcordoba/mano-a-mano/wiki/Integrantes-y-Roles)
