@@ -1,6 +1,7 @@
 # Bienvenido a la Wiki de Mano a Mano
 
-**Mano a Mano** es una plataforma web diseñada para conectar voluntarios con organizaciones que necesitan ayuda, optimizando la participación social.
+**Mano a Mano** es una plataforma web que acerca a quienes quieren colaborar con organizaciones que publican oportunidades de voluntariado. Centraliza convocatorias activas con información de ubicación, causa, tipo de actividad y disponibilidad, para que cada persona encuentre causas alineadas a su tiempo e intereses. Las organizaciones publican ofertas, gestionan postulaciones y se comunican con los voluntarios sin depender solo de redes informales, favoreciendo una participación social más visible y accesible.
+
 
 ---
 
